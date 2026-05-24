@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+header{
+    background-color: brown;
+    color: white;
+    padding: 20px;
+}
+
+header h1{
+    display: inline-block;
+}
+
+nav{
+    display: inline-block;
+    margin-left: 300px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero{
+    background-color: #d9b38c;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.menu{
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.coffee-card{
+    width: 250px;
+    display: inline-block;
+    background-color: white;
+    padding: 30px;
+    margin: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
